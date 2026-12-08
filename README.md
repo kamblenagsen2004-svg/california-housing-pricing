@@ -1,6 +1,6 @@
 # California Housing Price Prediction Service
 
-End-to-end machine learning pipeline and FastAPI inference microservice trained on OpenML dataset `43939` (California Housing, target: `MedHouseVal`).
+End-to-end machine learning pipeline and FastAPI inference microservice trained on OpenML dataset `43939` (California Housing, target: `median_house_value`).
 
 ## 1. Environment Setup & Dependency Installation
 
